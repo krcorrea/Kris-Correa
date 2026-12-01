@@ -1,5 +1,5 @@
-# Page1
-> This is a blockquote
+# Home
+> This is a website created for a lab assignment
 Lab assignment
 [Second page](https://krcorrea.github.io/labsite/second)
 
