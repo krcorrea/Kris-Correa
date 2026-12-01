@@ -1,6 +1,6 @@
 # Page1
 > This is a blockquote
 Lab assignment
-[Link](https://krcorrea.github.io/labsite/second)
+[Second page](https://krcorrea.github.io/labsite/second)
 
 ![The best videogame](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWvflkvJErDYY3glYtw2vPpxy1OGi_TSju0VY1LASsZg&s=10)
