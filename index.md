@@ -3,7 +3,7 @@
 Lab assignment
 
 
-[** Hobbies](https://krcorrea.github.io/Kris-Correa/second)
+[![Hobbies](https://cdn-v2.meme.com/memes/guy-pointing-at-himself/guy-pointing-at-himself-portrait-source-image.webp)](https://krcorrea.github.io/Kris-Correa/second)
 
 ![The best videogame](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWvflkvJErDYY3glYtw2vPpxy1OGi_TSju0VY1LASsZg&s=10)
 
