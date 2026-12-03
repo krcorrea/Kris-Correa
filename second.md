@@ -1,5 +1,6 @@
 [Home](https://krcorrea.github.io/Kris-Correa/)
 * Hobbies
+
 In my spare time I enjoy playing basketball, playing the drums, and hiking/being out in nature in general
 
 ![Ball](https://t4.ftcdn.net/jpg/08/41/70/51/360_F_841705173_daz3F24VETViFYBmLImUtulGGLHna9jt.jpg){: style="float: right; margin-left: 20px; width: 250px;"}
