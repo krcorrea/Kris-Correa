@@ -7,3 +7,4 @@ Lab assignment
 [![Achievments](https://dehraflicks.com/wp-content/uploads/2025/10/trophy-scaled.png){: style="width: 250px !important; height: auto;" }](https://krcorrea.github.io/Kris-Correa/Achievement)
 
 
+{% include glow.html %}
