@@ -1,0 +1,29 @@
+<style>
+  body {
+    background: #0a0a18;
+  }
+
+  .glow {
+    position: fixed;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    background: #7c3aed;
+    filter: blur(100px);
+    opacity: 0.5;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+  }
+</style>
+
+<div class="glow" id="glow"></div>
+
+<script>
+  const glow = document.getElementById("glow");
+
+  document.addEventListener("mousemove", (e) => {
+    glow.style.left = e.clientX + "px";
+    glow.style.top = e.clientY + "px";
+  });
+</script>
