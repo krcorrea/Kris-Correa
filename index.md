@@ -1,5 +1,5 @@
 # Home
-> This is a website created for a lab assignment
+> This is a website created for a lab assignment(Click the photos)
 Lab assignment
 
 
